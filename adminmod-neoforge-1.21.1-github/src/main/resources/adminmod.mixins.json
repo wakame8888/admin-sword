@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.adminmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityAccessor",
+    "LivingEntityAccessor",
+    "PersistentEntitySectionManagerAccessor",
+    "ServerLevelAccessor"
+  ],
+  "client": [
+    "client.MinecraftGlowingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
